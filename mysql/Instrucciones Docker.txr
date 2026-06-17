@@ -1,0 +1,7 @@
+
+#construir contenedor
+docker compose up -d --build
+
+
+#entrar al mysql por consola
+docker exec -it mi-contenedor-mysql mysql -u root -p
